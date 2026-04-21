@@ -210,13 +210,12 @@ inline void resetMemory(){
 
 ```
 
-### Input Format
+### Input/Output
 
-See the problem description above.
-
-### Output Format
-
-See the problem description above.
+This repository is evaluated as a header‑implementation task. The Online Judge
+will compile its own tests that include `template.h`. Locally, you can build
+and run the provided `test.cpp` (mirrors OJ tests) via the included
+`CMakeLists.txt`. No stdin/stdout I/O is required by your solution itself.
 
 ### Samples
 
@@ -289,11 +288,11 @@ CMakeCache.txt
 
 ### Submission Guidelines
 
-- The submitted code must be able to compile successfully through the above compilation process
-- The compiled executable file name must be `code`
-- The program needs to be able to read data from standard input and write results to standard output
-- Please ensure the code runs correctly within the given time and space limits
-- **You must use C++ or C language** to implement this assignment
+- Implement `allocate`, `deallocate`, and `resetMemory` in `template.h`.
+- OJ compiles its own harness; no standalone `main` is needed here.
+- For local verification, use the provided tests in `/workspace/data/069/test.cpp`.
+- A minimal project `CMakeLists.txt` is added for local testing; OJ Git build
+  will simply check that the repository compiles.
 
 ### Evaluation Notes
 
